@@ -54,5 +54,5 @@ frontend
 
 активность
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=empathyy0&include_all_commits=true&theme=dark" width="432" height="195" alt="Статистика публичных репозиториев empathyy0 на GitHub">
+  <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&amp;include_all_commits=true&amp;locale=ru&amp;bg_color=0d0d0d&amp;border_color=333333&amp;title_color=ffffff&amp;text_color=cccccc&amp;hide_rank=true&amp;border_radius=8&amp;disable_animations=true&amp;v=2" alt="Статистика GitHub пользователя empathy">
 </p>
