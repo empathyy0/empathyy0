@@ -59,7 +59,3 @@ frontend
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=empathyy0&include_all_commits=true&theme=dark" width="432" height="195" alt="Статистика публичных репозиториев empathyy0 на GitHub">
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=empathyy0&amp;locale=ru&amp;background=0d0d0d&amp;border=333333&amp;stroke=333333&amp;ring=ffffff&amp;fire=ffffff&amp;currStreakNum=ffffff&amp;currStreakLabel=ffffff&amp;sideNums=ffffff&amp;sideLabels=cccccc&amp;dates=999999&amp;border_radius=8&amp;disable_animations=true" width="495" height="195" alt="Общее число вкладов и серии дней с активностью empathyy0 на GitHub">
-</p>
