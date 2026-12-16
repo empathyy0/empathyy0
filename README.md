@@ -35,6 +35,9 @@ backend
 
 frontend
 
+![HTML](https://img.shields.io/badge/HTML-1c1c1c?style=flat-square&logo=html5&logoColor=ffffff)
+![CSS](https://img.shields.io/badge/CSS-1c1c1c?style=flat-square&logo=css&logoColor=ffffff)
+![Figma](https://img.shields.io/badge/Figma-1c1c1c?style=flat-square&logo=figma&logoColor=ffffff)
 ![React](https://img.shields.io/badge/React-1c1c1c?style=flat-square&logo=react&logoColor=ffffff)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1c1c1c?style=flat-square&logo=typescript&logoColor=ffffff)
 ![Vite](https://img.shields.io/badge/Vite-1c1c1c?style=flat-square&logo=vite&logoColor=ffffff)
