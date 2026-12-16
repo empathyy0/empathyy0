@@ -52,7 +52,7 @@ frontend
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&layout=compact&langs_count=6&hide_values=true&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&layout=compact&langs_count=6&hide_values=true&theme=dark" alt="Наиболее используемые языки">
 </p>
 
-активность
+## активность
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&include_all_commits=true&theme=dark" alt="Статистика GitHub пользователя empathy">
 </p>
