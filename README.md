@@ -1,5 +1,4 @@
-## Hi there 👋
-Я
+
 <h1 align="center">Привет, я empathy</h1>
 
 <p align="center">Python / FastAPI / React / TypeScript</p>
