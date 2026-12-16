@@ -50,12 +50,11 @@ frontend
 ![aiohttp](https://img.shields.io/badge/aiohttp-1c1c1c?style=flat-square&logo=aiohttp&logoColor=ffffff)
 ![vk_api](https://img.shields.io/badge/vk__api-1c1c1c?style=flat-square&logo=vk&logoColor=ffffff)
 
-<<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&amp;layout=compact&amp;langs_count=6&amp;hide_values=true&amp;locale=ru&amp;bg_color=0d0d0d&amp;border_color=333333&amp;title_color=ffffff&amp;text_color=cccccc&amp;border_radius=8&amp;disable_animations=true" alt="Наиболее используемые языки">
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&layout=compact&langs_count=6&hide_values=true&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&layout=compact&langs_count=6&hide_values=true&theme=dark" alt="Наиболее используемые языки">
 </p>
 
-<h2>активность</h2>
-
+активность
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&amp;include_all_commits=true&amp;locale=ru&amp;bg_color=0d0d0d&amp;border_color=333333&amp;title_color=ffffff&amp;text_color=cccccc&amp;icon_color=ffffff&amp;hide_rank=true&amp;border_radius=8&amp;disable_animations=true" alt="Статистика GitHub пользователя empathy">
+  <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=empathyy0&include_all_commits=true&theme=dark" width="432" height="195" alt="Статистика публичных репозиториев empathyy0 на GitHub">
 </p>
