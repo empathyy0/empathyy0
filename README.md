@@ -1,5 +1,5 @@
 
-<h1 align="center">empathy</h1>
+<h1 align="center">ку!</h1>
 
 <p align="center">Python / FastAPI / React / TypeScript</p>
 
