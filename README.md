@@ -4,7 +4,7 @@
 <p align="center">Python / FastAPI / React / TypeScript</p>
 
 Пишу на Python и TypeScript, разрабатываю веб-сервисы и ботов. Занимаюсь бэкендом, интерфейсами и интеграциями с внешними API. В разработке использую ИИ-ассистентов и агентов для написания кода, проверки решений и автоматизации задач.
-## Проекты
+## основные проекты
 
 ### emis
 
@@ -24,7 +24,7 @@ VK-бот для просмотра котировок акций и курсо�
 
 ## стек
 
-Backend
+backend
 
 ![Python](https://img.shields.io/badge/Python-1c1c1c?style=flat-square&logo=python&logoColor=ffffff)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1c1c1c?style=flat-square&logo=fastapi&logoColor=ffffff)
@@ -33,13 +33,13 @@ Backend
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1c1c1c?style=flat-square&logo=postgresql&logoColor=ffffff)
 ![SQLite](https://img.shields.io/badge/SQLite-1c1c1c?style=flat-square&logo=sqlite&logoColor=ffffff)
 
-Frontend
+frontend
 
 ![React](https://img.shields.io/badge/React-1c1c1c?style=flat-square&logo=react&logoColor=ffffff)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1c1c1c?style=flat-square&logo=typescript&logoColor=ffffff)
 ![Vite](https://img.shields.io/badge/Vite-1c1c1c?style=flat-square&logo=vite&logoColor=ffffff)
 
-Инструменты и интеграции
+инструменты и интеграции
 
 ![Docker](https://img.shields.io/badge/Docker-1c1c1c?style=flat-square&logo=docker&logoColor=ffffff)
 ![Alembic](https://img.shields.io/badge/Alembic-1c1c1c?style=flat-square)
@@ -47,7 +47,7 @@ Frontend
 ![aiohttp](https://img.shields.io/badge/aiohttp-1c1c1c?style=flat-square&logo=aiohttp&logoColor=ffffff)
 ![vk_api](https://img.shields.io/badge/vk__api-1c1c1c?style=flat-square&logo=vk&logoColor=ffffff)
 
-## Активность
+## активность
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&amp;locale=ru&amp;bg_color=0d0d0d&amp;border_color=333333&amp;title_color=ffffff&amp;text_color=cccccc&amp;icon_color=ffffff&amp;hide_rank=true&amp;border_radius=8&amp;disable_animations=true" width="432" height="195" alt="Статистика публичных репозиториев empathyy0 на GitHub">
