@@ -51,7 +51,7 @@ frontend
 ![vk_api](https://img.shields.io/badge/vk__api-1c1c1c?style=flat-square&logo=vk&logoColor=ffffff)
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&layout=compact&langs_count=6&hide_values=true&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&layout=compact&langs_count=6&hide_values=true&theme=dark)" alt="Наиболее используемые языки">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&layout=compact&langs_count=6&hide_values=true&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=empathyy0&layout=compact&langs_count=6&hide_values=true&theme=dark" alt="Наиболее используемые языки">
 </p>
 
 ## активность
