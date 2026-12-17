@@ -58,6 +58,7 @@ frontend
 </p>
 
 ## активность
+
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&custom_title=my%20github%20stats&include_all_commits=true&theme=dark" alt="Статистика GitHub пользователя empathy">
+  <img src="https://github-stats-extended.vercel.app/api?username=empathyy0&custom_title=my%20github%20stats&include_all_commits=true&theme=dark&v=20261217" alt="Статистика GitHub пользователя empathy">
 </p>
